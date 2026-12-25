@@ -5,36 +5,12 @@
   <img src="https://img.shields.io/badge/Toolchain-CANN%209.0.0--beta.2-FF6A00" alt="CANN">
   <img src="https://img.shields.io/badge/Language-Ascend%20C%20%7C%20C%2B%2B%20%7C%20Python%20%7C%20Triton-3776AB" alt="Language">
   <img src="https://img.shields.io/badge/Domain-Operator%20Optimization%20%7C%20LLM%20Inference-2E7D32" alt="Domain">
-  <img src="https://img.shields.io/badge/Award-National%20Third%20Prize-C8102E" alt="Award">
-  <img src="https://img.shields.io/badge/University-Zhengzhou%20University-3F51B5" alt="University">
-  <img src="https://img.shields.io/badge/Team-Qiushi%20Dandang-1E88E5" alt="Team">
   <img src="https://img.shields.io/badge/License-MIT-blue" alt="License">
 </p>
 
-> 作者：朱添强 · 郑州大学 · 求实担当队
+> 作者：朱添强
 >
 > 第十届华为 ICT 大赛中国总决赛挑战赛项目合集：覆盖 **Ascend C 算子开发与性能优化**、**LLM 推理引擎加速**、**鲲鹏高性能计算调优**、**算子/模型迁移** 等多个赛题方向。核心方法是用 `msprof` 做性能画像，定位硬件瓶颈，再针对昇腾 NPU 与鲲鹏 ARM 平台的微架构特性做逐层优化。
-
-## 获奖信息
-
-| 项目 | 内容 |
-| --- | --- |
-| 赛事 | 第十届华为 ICT 大赛中国总决赛 · 挑战赛 |
-| 奖项 | **全国三等奖** |
-| 队伍 | 求实担当 |
-| 学校 | 郑州大学 |
-| 指导教师 | 段鹏松 |
-| 证书编号 | ICT202603000071 |
-| 时间 | 2026 年 4 月 |
-
-<p align="center">
-  <img src="docs/assets/award-certificate.png" width="720" alt="第十届华为ICT大赛中国总决赛挑战赛 全国三等奖证书">
-</p>
-
-<p align="center">
-  <img src="docs/assets/award-trophy.jpg" width="280" alt="挑战赛三等奖奖杯">
-  <img src="docs/assets/award-ceremony.jpg" width="460" alt="第十届华为ICT大赛中国总决赛颁奖典礼">
-</p>
 
 ## 项目简介
 
@@ -204,3 +180,24 @@ python baseline.py        # 输出 PyTorch 原生实现平均延迟
 ## License
 
 本仓库中原创的文档、脚本与代码采用 [MIT License](LICENSE)。第三方与上游代码适用其原有许可，见 [NOTICE.md](NOTICE.md)。
+
+## 获奖情况
+
+| 项目 | 内容 |
+| --- | --- |
+| 赛事 | 第十届华为 ICT 大赛中国总决赛 · 挑战赛 |
+| 奖项 | **全国三等奖** |
+| 队伍 | 求实担当 |
+| 学校 | 郑州大学 |
+| 指导教师 | 段鹏松 |
+| 证书编号 | ICT202603000071 |
+| 时间 | 2026 年 4 月 |
+
+<p align="center">
+  <img src="docs/assets/award-certificate.png" width="720" alt="第十届华为ICT大赛中国总决赛挑战赛 全国三等奖证书">
+</p>
+
+<p align="center">
+  <img src="docs/assets/award-trophy.jpg" width="280" alt="挑战赛三等奖奖杯">
+  <img src="docs/assets/award-ceremony.jpg" width="460" alt="第十届华为ICT大赛中国总决赛颁奖典礼">
+</p>
