@@ -1,0 +1,40 @@
+# ---------- C / C++ / CMake ----------
+build/
+build_out/
+cmake-build-*/
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.run
+*.om
+
+# ---------- Ascend / profiling ----------
+OPPROF_*/
+msprof_output/
+kernel_meta/
+*.bin
+visualize_data.bin
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---------- Logs / temporary ----------
+*.log
+*.tmp
+*.swp
+
+# ---------- IDE / OS ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
