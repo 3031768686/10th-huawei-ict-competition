@@ -30,7 +30,7 @@
 
 | 文件 | 说明 |
 | --- | --- |
-| [assets/award-certificate.png](assets/award-certificate.png) | 第十届华为 ICT 大赛中国总决赛挑战赛 全国三等奖证书（朱添强，郑州大学，求实担当队） |
+| [assets/award-certificate.png](assets/award-certificate.png) | 第十届华为 ICT 大赛中国总决赛挑战赛 全国三等奖证书（郑州大学，求实担当队） |
 | [assets/award-trophy.jpg](assets/award-trophy.jpg) | 挑战赛三等奖奖杯 |
 | [assets/award-ceremony.jpg](assets/award-ceremony.jpg) | 中国总决赛颁奖典礼合影 |
 
